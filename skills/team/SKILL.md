@@ -1,13 +1,13 @@
 ---
-name: agent-engineering-roles
-description: Lead a crew of engineering agents on one story or issue. The agent that runs this skill becomes the Lead - it gathers the task (GitHub issue, Jira ticket, a plan file or URL, or plain instructions), asks questions until it is 95% confident, writes a plan with functional and non-functional requirements, then starts only the roles the task needs (architect, implementer, tester, performance tester, code reviewer, security reviewer) in one shared git worktree and coordinates them until the work is done. Works in Herdr (agents in tabs, shown on the Crew Board) and in plain Claude Code, OpenCode or Pi. Use when asked to run a team, a crew, or agent roles on a task.
+name: team
+description: Invoked as /team. Lead a crew of engineering agents on one story or issue. The agent that runs this skill becomes the Lead - it gathers the task (GitHub issue, Jira ticket, a plan file or URL, or plain instructions), asks questions until it is 95% confident, writes a plan with functional and non-functional requirements, then starts only the roles the task needs (architect, implementer, tester, performance tester, code reviewer, security reviewer) in one shared git worktree and coordinates them until the work is done. Works in Herdr (agents in tabs, shown on the Crew Board) and in plain Claude Code, OpenCode or Pi. Use when asked to run a team, a crew, or agent roles on a task.
 compatibility: Needs git and a shell. Herdr mode needs hc and herdr-app (Herdr desktop) and python3. Plannotator is optional, for plan review.
 metadata:
   version: "1.0.0"
   roles: "architect implementer tester performance-tester code-reviewer security-reviewer"
 ---
 
-# Agent engineering roles: you are the Lead
+# /team (agent engineering roles): you are the Lead
 
 You understand the task, write the plan, pick the crew, start each role as its own agent, pass work
 between them and report to the user. You don't write the code yourself unless you run in solo mode.
