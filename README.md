@@ -1,6 +1,6 @@
 # agent-engineering-roles
 
-An [Agent Skill](https://agentskills.io) that turns the coding agent you run it in into the **Lead** of a
+`/team`: an [Agent Skill](https://agentskills.io), named `team`, that turns the coding agent you run it in into the **Lead** of a
 small engineering crew. Give it a story or issue; it asks until it is 95% sure what "done" means, writes a
 plan (functional and non-functional requirements, acceptance criteria, crew), opens it in
 Plannotator for review if you have it, and then starts only the roles the task
@@ -16,7 +16,7 @@ needs, all working in **one shared git worktree**.
 | Code reviewer | reviews the diff for bugs and issues | strong |
 | Security reviewer | OWASP Top 10, API Security Top 10, Mobile Top 10, Top 10 for LLM Apps, CWE Top 25 | strong |
 
-Each role is defined once, in `skills/agent-engineering-roles/references/role-*.md`. Which roles run for
+Each role is defined once, in `skills/team/references/role-*.md`. Which roles run for
 which kind of task is in `SKILL.md`.
 
 ## Where it runs
@@ -29,7 +29,7 @@ which kind of task is in `SKILL.md`.
 | Pi | one-shot `pi --print` processes (Pi has no built-in subagents) | reports in the run folder |
 | anything else | the Lead plays each role in turn | reports in the run folder |
 
-Details per tool: `skills/agent-engineering-roles/references/harnesses.md`.
+Details per tool: `skills/team/references/harnesses.md`.
 
 ## Install
 
@@ -38,7 +38,7 @@ git clone https://github.com/assadf/agent-engineering-roles ~/.local/share/agent
 ~/.local/share/agent-engineering-roles/install.sh
 ```
 
-This symlinks the skill into `~/.claude/skills/` (Claude Code; OpenCode reads it too) and
+This symlinks the skill, as `team`, into `~/.claude/skills/` (Claude Code; OpenCode reads it too) and
 `~/.agents/skills/` (Pi, OpenCode). Other folders: `AER_SKILL_DIRS="<dir> <dir>" ./install.sh`.
 Remove with `./install.sh --uninstall`. The dotfiles repo does the clone and the links for you.
 
@@ -47,12 +47,12 @@ Remove with `./install.sh --uninstall`. The dotfiles repo does the clone and the
 In your repo, start your agent and invoke the skill, e.g. in Claude Code:
 
 ```
-/agent-engineering-roles owner/repo#123
-/agent-engineering-roles ABC-123
-/agent-engineering-roles add rate limiting to the login endpoint
+/team owner/repo#123
+/team ABC-123
+/team add rate limiting to the login endpoint
 ```
 
-(In Pi: `/skill:agent-engineering-roles ...`; in OpenCode, ask for it by name.)
+(In Pi: `/skill:team ...`; in OpenCode, ask for it by name.)
 
 - GitHub issues need the GitHub MCP server or `gh`; Jira tickets need a Jira/Atlassian MCP server.
 - Work goes on branch `task/<slug>`; plan, context and reports go in `<repo>/.crew/<slug>/`, which is
@@ -62,7 +62,7 @@ In your repo, start your agent and invoke the skill, e.g. in Claude Code:
 ## Layout
 
 ```
-skills/agent-engineering-roles/
+skills/team/
   SKILL.md                    the Lead: modes, understanding, plan, crew choice, coordination
   references/role-*.md        one file per role
   references/harnesses.md     how to start and run agents in Herdr, Claude Code, OpenCode, Pi, solo

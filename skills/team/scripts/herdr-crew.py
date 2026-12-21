@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""herdr-crew: the Herdr side of the agent-engineering-roles skill.
+"""herdr-crew: the Herdr side of the team skill (agent-engineering-roles).
 
 Run it from the Lead's terminal (HC_TERMINAL_ID must be set). It only uses hc and herdr-app, and puts
 labels on terminals that Herdr's Crew Board and Task Plan panels read:

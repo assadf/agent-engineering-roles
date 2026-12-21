@@ -25,7 +25,7 @@ Board (Not started / Working / Done) and the Task Plan panel.
   attached context:
   ```sh
   crew handoff --task <slug> --plan <run>/plan.md --base <base> -- \
-    <your CLI> "Use the agent-engineering-roles skill. Lead the approved task in <run>/plan.md (context: <run>/context.md). The plan is approved: start at step 5."
+    <your CLI> "Use the team skill (/team). Lead the approved task in <run>/plan.md (context: <run>/context.md). The plan is approved: start at step 5."
   ```
   `<your CLI>` is the program you run in, with the Lead's model: `claude --model opus`, `opencode`, `pi`.
   Tell the user to switch to the new space (its board shows the crew), then mark your own part done:

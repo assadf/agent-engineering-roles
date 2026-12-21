@@ -1,11 +1,11 @@
 #!/usr/bin/env sh
-# Links the agent-engineering-roles skill into the skill folders coding agents read:
+# Links the team skill (agent-engineering-roles) into the skill folders coding agents read:
 #   ~/.claude/skills   Claude Code (OpenCode reads it too)
 #   ~/.agents/skills   the shared folder Pi and OpenCode read
 # Symlinks, so `git pull` here updates every agent. Remove them with: ./install.sh --uninstall
 set -eu
-SRC="$(cd "$(dirname "$0")" && pwd)/skills/agent-engineering-roles"
-NAME=agent-engineering-roles
+SRC="$(cd "$(dirname "$0")" && pwd)/skills/team"
+NAME=team
 TARGETS="${AER_SKILL_DIRS:-$HOME/.claude/skills $HOME/.agents/skills}"
 
 for dir in $TARGETS; do
